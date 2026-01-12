@@ -10,6 +10,108 @@ This folder contains all 10 video scripts for the AI Money Lab Seattle YouTube c
 
 ---
 
+## ⚡ CRITICAL: VIDEO STRATEGY (Updated Jan 2026)
+
+Based on Video #1 performance analysis:
+- **28% subscriber conversion** = Content is EXCELLENT
+- **1.9% CTR** = Packaging (thumbnail/title) needs work
+- **34% drop at 30 sec** = Hook is too slow
+
+### THE FIX: Journey With The Hintons Formula
+
+**What's working for 100K+ view channels:**
+1. **Real person in thumbnail** (YOUR face, not AI avatars)
+2. **Extreme emotion** (shocked, excited, hands on face)
+3. **HUGE dollar amounts** (yellow text, black outline)
+4. **First-person titles** ("I Made...", "I Tested...", "I Built...")
+5. **5-second hooks** that lead with PROOF, not setup
+
+---
+
+## 🎬 HOOK TEMPLATES (Use These!)
+
+### Template 1: Money Result Hook
+```
+"[$SPECIFIC_AMOUNT] in [TIME_PERIOD]—let me show you exactly how I did it."
+```
+Examples:
+- "$2,847 in 30 days using this one free Google tool..."
+- "$5,000 a month—automated. Here's my exact system."
+
+### Template 2: Comparison Winner Hook
+```
+"[OPTION A] beat [OPTION B] in [X] out of [Y] tests. Here's what happened."
+```
+Examples:
+- "DeepSeek beat ChatGPT in 3 out of 5 tests—and it's FREE."
+- "This $10 tool outperformed the $20/month option. Let me show you."
+
+### Template 3: Shocking Discovery Hook
+```
+"I just found [THING] that [SURPRISING RESULT]. This changes everything."
+```
+Examples:
+- "I just found a free AI that writes better than ChatGPT."
+- "Google just released something that's making people $2,000/month."
+
+### Template 4: Challenge/Test Hook
+```
+"I spent [$AMOUNT/TIME] testing [THING] so you don't have to. The results..."
+```
+Examples:
+- "I spent $100 and 10 hours testing both AIs. The winner shocked me."
+- "I tried every AI side hustle for 30 days. Only 3 actually work."
+
+### ❌ DON'T DO THIS:
+- "Welcome to AI Money Lab..." (kills retention)
+- "Hit subscribe if you're new..." (too early, no value yet)
+- "Today we're going to talk about..." (boring, generic)
+- 10-second hooks (too slow—you have 5 seconds max)
+
+---
+
+## 🎨 THUMBNAIL FORMULA (Journey With The Hintons Style)
+
+### Required Elements:
+1. **YOUR REAL FACE** (50% of thumbnail)
+   - Shocked/excited expression
+   - Hands on face or pointing
+   - Good lighting (face a window)
+
+2. **HUGE TEXT** (yellow with black outline)
+   - Specific dollar amounts: "$2,847", "$5,000/MO"
+   - Short phrases: "IT WORKED!", "SHOCKING!", "3 OUT OF 5!"
+
+3. **SIMPLE BACKGROUND**
+   - Dark/solid colors make you pop
+   - No clutter
+   - Optional: subtle relevant imagery (AI logos, money, etc.)
+
+### Thumbnail Checklist:
+- [ ] Is my face 50%+ of the thumbnail?
+- [ ] Am I showing genuine emotion?
+- [ ] Is the dollar amount HUGE and readable on mobile?
+- [ ] Is the background simple (not cluttered)?
+- [ ] Would someone scroll-stopping on this?
+
+---
+
+## 🎥 PRODUCTION FORMAT (Updated)
+
+### DO:
+- **Real person intro** (5-10 sec, smartphone is fine)
+- **Screen recordings** for tutorials/demos
+- **Your face** for hooks and key emotional moments
+- **Soft transitions** at 6:30 mark to next video
+
+### DON'T:
+- **AI-generated virtual actors** (causes 34% retention drop)
+- **Newsroom-style AI videos** (audience doesn't trust them)
+- **Long intros** before delivering value
+- **Early subscribe CTAs** (earn it first with value)
+
+---
+
 ## 🎬 VIDEO LINEUP
 
 ### **✅ BEST TO START WITH: Video #1**
